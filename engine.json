@@ -1,9 +1,9 @@
 {
-  "serial": 3,
+  "serial": 4,
   "ytdlp": {
-    "version": "2026.12.06",
-    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos.zip",
-    "sha256": "c3cbf6c48e3bfcee55a645b4d801b3840641ba49e1223afc2c2db42e7d91f58a"
+    "version": "2026.12.12",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_macos.zip",
+    "sha256": "29148ce37b511c90c7df1972b0c42746b20eef22dfc307224a1364ca3b5e1991"
   },
   "deno": {
     "version": "2.9.9",
